@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ord_1796562944949_inb2z",
+    "orderNumber": "AB-27297",
+    "customerName": "Bhavin",
+    "phone": "6354578240",
+    "email": "sorathiyabhavin234@gmail.com",
+    "address": "Naranpura",
+    "city": "SabarmatiTaluka",
+    "state": "Gujarat",
+    "pincode": "380063",
+    "latitude": 23.053548763536714,
+    "longitude": 72.54064669237071,
+    "mapUrl": "https://www.google.com/maps?q=23.053548763536714,72.54064669237071",
+    "items": [
+      {
+        "productId": "anarkali-02",
+        "name": "Anarkali 02 (Alabaster Ivory)",
+        "size": "XXL",
+        "quantity": 1,
+        "price": 8990,
+        "image": "/images/brand_story_editorial_1791119191742.jpg"
+      }
+    ],
+    "total": 8091,
+    "paymentMethod": "CASH_ON_DELIVERY",
+    "status": "DELIVERED",
+    "createdAt": "2026-12-06T13:15:44.949Z"
+  },
+  {
+    "id": "ord_1796666988064_xp9u6",
+    "orderNumber": "AB-24143",
+    "customerName": "Bhavin",
+    "phone": "6354578240",
+    "email": "sorathiyabhavin234@gmail.com",
+    "address": "Naranpura",
+    "city": "SabarmatiTaluka",
+    "state": "Gujarat",
+    "pincode": "380063",
+    "latitude": 23.053548763536714,
+    "longitude": 72.54064669237071,
+    "mapUrl": "https://www.google.com/maps?q=23.053548763536714,72.54064669237071",
+    "items": [
+      {
+        "productId": "anarkali-02",
+        "name": "Anarkali 02",
+        "size": "XXL",
+        "quantity": 1,
+        "price": 8990,
+        "image": "https://res.cloudinary.com/ortlyekv/image/upload/v1796664636/aabha-clothing/brand_story_editorial_1791119191742.jpg"
+      }
+    ],
+    "total": 8990,
+    "paymentMethod": "CASH_ON_DELIVERY",
+    "status": "PENDING_VERIFICATION",
+    "createdAt": "2026-12-07T18:09:48.065Z"
+  }
+]

@@ -1,0 +1,124 @@
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Product {
+  id             String   @id @default(cuid())
+  sku            String   @unique
+  name           String
+  category       String   // 'Anarkali' | '3-Piece Dresses' | 'Co-ord Sets' | 'Chikankari Suit'
+  price          Float
+  originalPrice  Float?
+  inStock        Boolean  @default(true)
+  isNewArrival   Boolean  @default(false)
+  isCurated      Boolean  @default(false)
+  primaryImage   String
+  secondaryImage String?
+  gallery        String[] @default([])
+  sizes          String[] @default(["XS", "S", "M", "L", "XL", "XXL"])
+  description    String   @default("")
+  fabric         String   @default("")
+  colorName      String   @default("")
+  highlights     String[] @default([])
+  fabricAndCare  String[] @default([])
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  @@index([category])
+  @@index([inStock])
+  @@index([createdAt])
+}
+
+model Order {
+  id            String   @id @default(cuid())
+  orderNumber   String   @unique // e.g. "AB-24810"
+  customerName  String
+  phone         String
+  email         String?
+  address       String
+  city          String
+  state         String
+  pincode       String
+  latitude      Float?
+  longitude     Float?
+  mapUrl        String?
+  total         Float
+  status        String   @default("PENDING_VERIFICATION") // PENDING_VERIFICATION | CONFIRMED | DISPATCHED | DELIVERED | CANCELLED
+  paymentMethod String   @default("CASH_ON_DELIVERY")
+  items         Json     // Array of ordered items [{ productId, name, size, quantity, price }]
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  @@index([phone])
+  @@index([status])
+  @@index([createdAt])
+}
+
+model SiteSetting {
+  id        String   @id
+  data      Json
+  updatedAt DateTime @updatedAt
+}
+
+model UploadedImage {
+  id        String   @id
+  mimeType  String
+  data      String
+  createdAt DateTime @default(now())
+}
+
+model User {
+  id               String    @id
+  name             String
+  email            String    @unique
+  phone            String    @default("")
+  passwordHash     String
+  resetToken       String?
+  resetTokenExpiry DateTime?
+  createdAt        DateTime  @default(now())
+  updatedAt        DateTime  @updatedAt
+}
+
+model Inquiry {
+  id        String   @id
+  name      String
+  email     String
+  phone     String   @default("")
+  topic     String   @default("General Inquiry")
+  message   String
+  status    String   @default("UNREAD") // UNREAD | RESPONDED | RESOLVED
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([status])
+  @@index([createdAt])
+}
+
+model Subscriber {
+  id           String   @id
+  email        String   @unique
+  source       String   @default("Storefront Footer")
+  subscribedAt DateTime @default(now())
+}
+
+model Review {
+  id            String   @id
+  productId     String
+  productName   String   @default("Silhouette")
+  author        String
+  sizePurchased String   @default("M")
+  rating        Int      @default(5)
+  date          String
+  title         String
+  comment       String
+  createdAt     DateTime @default(now())
+
+  @@index([productId])
+  @@index([createdAt])
+}

@@ -1,0 +1,50 @@
+{
+  "name": "aabha-clothing",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "postinstall": "prisma generate",
+    "dev": "next dev --port 3000",
+    "dev:vite": "vite --port=3000 --host=0.0.0.0",
+    "build": "prisma generate && next build",
+    "start": "next start --port 3000",
+    "lint": "tsc --noEmit",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:all": "tsx __tests__/run-all-tests.ts",
+    "test:api": "jest",
+    "test:live": "node scripts/verify-all.mjs"
+  },
+  "dependencies": {
+    "@prisma/client": "6.19.3",
+    "@tailwindcss/postcss": "^4.3.3",
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.1.1",
+    "dotenv": "^17.2.3",
+    "lucide-react": "^0.546.0",
+    "motion": "^12.23.24",
+    "next": "^15.5.27",
+    "nodemailer": "^10.6.4",
+    "postcss": "^8.5.29",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "vite": "^8.3.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^22.14.0",
+    "@types/nodemailer": "^8.0.2",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "autoprefixer": "^10.4.21",
+    "esbuild": "^0.28.2",
+    "jest": "^30.4.2",
+    "prisma": "6.19.3",
+    "sharp": "^0.35.5",
+    "tailwindcss": "^4.3.3",
+    "ts-jest": "^29.4.15",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

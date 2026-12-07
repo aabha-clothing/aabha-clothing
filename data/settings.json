@@ -1,0 +1,382 @@
+{
+  "logoUrl": "/logo.svg",
+  "heroBanner": "https://res.cloudinary.com/ortlyekv/image/upload/v1796664632/aabha-clothing/hero_editorial_banner_1791119088652.jpg",
+  "heroBannerMobile": "",
+  "heroCoords": "https://res.cloudinary.com/ortlyekv/image/upload/v1796664633/aabha-clothing/hero_slide_coords_1791228726563.jpg",
+  "heroCoordsMobile": "",
+  "heroEthnic": "https://res.cloudinary.com/ortlyekv/image/upload/v1796664634/aabha-clothing/hero_slide_ethnic_1791228741882.jpg",
+  "heroEthnicMobile": "",
+  "whatsappNumber": "919876543210",
+  "supportEmail": "care@aabhaclothing.com",
+  "supportPhone": "+91 98765 43210",
+  "instagramUrl": "https://instagram.com/aabhaclothing",
+  "instagramHandle": "@aabhaclothing",
+  "storeAddress": "AABHA Atelier, Mumbai, Maharashtra 400001",
+  "storeHours": "Monday to Saturday · 10:00 AM – 7:00 PM IST",
+  "brandStory": "https://res.cloudinary.com/ortlyekv/image/upload/v1796664636/aabha-clothing/brand_story_editorial_1791119191742.jpg",
+  "igPhotos": [
+    "https://res.cloudinary.com/ortlyekv/image/upload/v1796664637/aabha-clothing/product_kurta_ivory_1791119105107.jpg",
+    "https://res.cloudinary.com/ortlyekv/image/upload/v1796664639/aabha-clothing/product_kurtaset_sand_1791119136277.jpg",
+    "https://res.cloudinary.com/ortlyekv/image/upload/v1796664642/aabha-clothing/product_dress_ochre_1791119165890.jpg",
+    "https://res.cloudinary.com/ortlyekv/image/upload/v1796664643/aabha-clothing/product_coords_charcoal_1791119178003.jpg",
+    "https://res.cloudinary.com/ortlyekv/image/upload/v1796664638/aabha-clothing/product_kurta_olive_1791119121380.jpg",
+    "https://res.cloudinary.com/ortlyekv/image/upload/v1796664640/aabha-clothing/product_kurtaset_rosewood_1791119152298.jpg"
+  ],
+  "announcementText": "Complimentary express shipping across India on orders above ₹1,999 · Artisan Handcrafted",
+  "heroSlide1Eyebrow": "INAUGURAL EDIT · HANDLOOM",
+  "heroSlide1Heading": "EFFORTLESSLY INDIAN.",
+  "heroSlide1Subheading": "Modern silhouettes. Timeless elegance.",
+  "heroSlide1ButtonLabel": "SHOP THE COLLECTION",
+  "heroSlide1TargetCategory": "All Collection",
+  "heroSlide2Eyebrow": "THE CO-ORD EDIT",
+  "heroSlide2Heading": "MODERN. EFFORTLESS. YOURS.",
+  "heroSlide2Subheading": "Contemporary silhouettes designed for everyday elegance.",
+  "heroSlide2ButtonLabel": "SHOP CO-ORDS",
+  "heroSlide2TargetCategory": "Co-ord Sets",
+  "heroSlide3Eyebrow": "TIMELESS INDIAN",
+  "heroSlide3Heading": "MADE FOR EVERY MOMENT.",
+  "heroSlide3Subheading": "Refined Indian silhouettes for celebrations and everyday occasions.",
+  "heroSlide3ButtonLabel": "EXPLORE THE COLLECTION",
+  "heroSlide3TargetCategory": "All Collection",
+  "categorySectionEyebrow": "THE LAUNCH SILHOUETTES",
+  "categorySectionHeading": "Shop By Category",
+  "categorySectionSubheading": "Fluid silhouettes tailored for effortless elegance",
+  "categoryNames": {
+    "Anarkali": "Anarkali",
+    "Kurta Set": "Kurta Set",
+    "Co-ord Sets": "Co-ord Sets",
+    "3-Piece Dresses": "Kurta Set",
+    "Chikankari Suit": "Chikankari Suit"
+  },
+  "categoryTaglines": {
+    "Anarkali": "Fluid kalidar silhouettes in Chanderi & silk",
+    "Kurta Set": "Complete ensembles with mulmul dupatta",
+    "Co-ord Sets": "Tailored twin-sets for modern refinement",
+    "3-Piece Dresses": "Complete ensembles with mulmul dupatta",
+    "Chikankari Suit": "Intricate tone-on-tone artisanal needlework"
+  },
+  "categoryImages": {
+    "Anarkali": "https://res.cloudinary.com/ortlyekv/image/upload/v1796664642/aabha-clothing/product_dress_ochre_1791119165890.jpg",
+    "Kurta Set": "https://res.cloudinary.com/ortlyekv/image/upload/v1796664639/aabha-clothing/product_kurtaset_sand_1791119136277.jpg",
+    "Co-ord Sets": "https://res.cloudinary.com/ortlyekv/image/upload/v1796664643/aabha-clothing/product_coords_charcoal_1791119178003.jpg",
+    "Chikankari Suit": "https://res.cloudinary.com/ortlyekv/image/upload/v1796664637/aabha-clothing/product_kurta_ivory_1791119105107.jpg"
+  },
+  "customCategories": [],
+  "newArrivalsEyebrow": "INAUGURAL RELEASE",
+  "newArrivalsHeading": "New Arrivals",
+  "newArrivalsSubheading": "Handcrafted in limited quantities with artisanal attention.",
+  "brandStoryEyebrow": "OUR ESSENCE",
+  "brandStoryTitle": "MADE FOR YOUR EVERYDAY ELEGANCE",
+  "brandStoryParagraph1": "Born from a desire to move beyond heavy occasion-only ornamentation, AABHA reimagines Indian textile heritage for the rhythm of modern life. Our collection brings together panelled Anarkalis, three-piece Chanderi ensembles, tailored Khadi co-ord sets, and authentic hand-embroidered Chikankari.",
+  "brandStoryParagraph2": "Every garment is tailored with French seams, deep concealed pockets, and soft cotton mulmul linings—silhouettes that feel as natural in morning light as they do at an intimate evening gathering.",
+  "brandStoryButtonText": "Discover Our Craft",
+  "brandStoryButtonLink": "about",
+  "curatedEyebrow": "THE CURATED COLLECTION",
+  "curatedHeading": "Artisanal Grace, Tailored For Life",
+  "curatedSubheading": "Each piece reflects our commitment to preserving heritage weaving techniques through modern, wearable design.",
+  "trustBadge1Title": "Artisan Handcrafted",
+  "trustBadge1Subtitle": "Complimentary insured express delivery across all Indian PIN codes.",
+  "trustBadge2Title": "French Seams & Mulmul Lining",
+  "trustBadge2Subtitle": "14-day complimentary doorstep return and size exchange.",
+  "trustBadge3Title": "Complimentary Express Delivery & COD",
+  "trustBadge3Subtitle": "Zero advance payment. Pay conveniently via cash or UPI upon delivery.",
+  "trustBadge4Title": "Dedicated Atelier Concierge",
+  "trustBadge4Subtitle": "Crafted in India with authentic handloom textiles and artisanal tailoring.",
+  "igSectionEyebrow": "MOMENTS IN AABHA",
+  "igSectionHeading": "The Living Atelier",
+  "igSectionSubheading": "Follow our story on Instagram",
+  "aboutHeroHeading": "Quiet Indian Luxury, Woven for the Everyday Hour.",
+  "aboutHeroLead": "AABHA was founded with a singular conviction: Indian textiles do not belong locked inside occasion trunks. Handwoven Chanderi silk, breathable linen, kora cotton, and fine khadi deserve to be inhabited every single day—cut with architectural clarity, deep pockets, and unhurried grace.",
+  "aboutFoundationalTitle": "Handcrafted Foundational Silhouettes.",
+  "aboutFoundationalBody": "Instead of producing hundreds of fleeting styles each month, our curated edition consists of thoughtfully tailored garments across our foundational categories: Anarkalis, Three-Piece Dresses, Contemporary Co-ord Sets, and Authentic Chikankari.",
+  "homeSectionsOrder": [
+    "hero",
+    "categories",
+    "new_arrivals",
+    "brand_story",
+    "curated",
+    "trust_badges",
+    "instagram"
+  ],
+  "showAnnouncementBar": true,
+  "showHeroCarousel": true,
+  "showCategorySection": true,
+  "showNewArrivals": true,
+  "showBrandStory": true,
+  "showCuratedSection": true,
+  "showTrustBadges": true,
+  "showInstagramSection": true,
+  "showFooterNewsletter": true,
+  "showAboutHero": true,
+  "showAboutFoundational": true,
+  "showContactChannels": true,
+  "showContactForm": true,
+  "showProductReviews": true,
+  "showRelatedProducts": true,
+  "showPinCodeChecker": true,
+  "showShopHeader": true,
+  "showShopFilters": true,
+  "showSizeRecommender": true,
+  "sizeRecommenderNote": "Tailored with 2.5″ comfortable ease for effortless all-day wear.",
+  "showWhatsAppDirectOrder": true,
+  "whatsAppOrderButtonText": "Quick Order on WhatsApp",
+  "showRecentlyViewed": true,
+  "recentlyViewedTitle": "Recently Viewed Silhouettes",
+  "showCodTrustGuarantee": true,
+  "codTrustPillar1Title": "Zero Advance Payment",
+  "codTrustPillar1Desc": "Pay only when your parcel arrives safely at your doorstep.",
+  "codTrustPillar2Title": "Doorstep Cash or UPI",
+  "codTrustPillar2Desc": "Pay courier conveniently via Cash, GPay, PhonePe, or Paytm.",
+  "codTrustPillar3Title": "14-Day Free Exchange",
+  "codTrustPillar3Desc": "Doorstep size replacement or exchange if fit needs adjusting.",
+  "showOrderSelfService": true,
+  "showBagDrawerWhatsAppOrder": true,
+  "heroBannerHeight": "standard",
+  "heroFocalAlignment": "center",
+  "heroOverlayOpacity": 25,
+  "heroBannerBlur": 0,
+  "heroBackdropBlur": 0,
+  "headerOpacity": 95,
+  "headerBlur": 8,
+  "drawerBackdropBlur": 4,
+  "drawerBackdropOpacity": 60,
+  "enableGlassBlur": true,
+  "glassBlurIntensity": "subtle",
+  "storefrontBgTint": "#FAF8F5",
+  "storefrontAccentColor": "#6E5043",
+  "announcementBgColor": "#231F1D",
+  "announcementTextColor": "#FAF8F5",
+  "enablePageAnimations": true,
+  "enableHeroAutoplay": true,
+  "heroAutoplayInterval": 5,
+  "enableImageZoomOnHover": true,
+  "animationTimingSpeed": "smooth",
+  "shopHeaderTitle": "The Complete Collection",
+  "shopHeaderSubtitle": "Artisan handlooms, airy Chanderi silks, and tailored silhouettes for everyday grace.",
+  "showShopSort": true,
+  "aboutFoundationalPhoto": "https://res.cloudinary.com/ortlyekv/image/upload/v1796664636/aabha-clothing/brand_story_editorial_1791119191742.jpg",
+  "navLinks": [
+    {
+      "id": "nav-home",
+      "href": "/",
+      "label": "Home",
+      "visible": true
+    },
+    {
+      "id": "nav-new-arrivals",
+      "href": "/#new-arrivals",
+      "label": "New Arrivals",
+      "visible": true
+    },
+    {
+      "id": "nav-shop",
+      "href": "/shop",
+      "label": "All Collection",
+      "visible": true
+    },
+    {
+      "id": "nav-anarkali",
+      "href": "/shop?category=Anarkali",
+      "label": "Anarkali",
+      "visible": true
+    },
+    {
+      "id": "nav-3piece",
+      "href": "/shop?category=Kurta Set",
+      "label": "Kurta Set",
+      "visible": true
+    },
+    {
+      "id": "nav-coord",
+      "href": "/shop?category=Co-ord Sets",
+      "label": "Co-ord Sets",
+      "visible": true
+    },
+    {
+      "id": "nav-chikankari",
+      "href": "/shop?category=Chikankari Suit",
+      "label": "Chikankari Suit",
+      "visible": true
+    },
+    {
+      "id": "nav-about",
+      "href": "/about",
+      "label": "About",
+      "visible": true
+    },
+    {
+      "id": "nav-contact",
+      "href": "/contact",
+      "label": "Contact",
+      "visible": true
+    },
+    {
+      "id": "nav-orders",
+      "href": "/my-orders",
+      "label": "Track Orders",
+      "visible": true
+    }
+  ],
+  "footerColumns": [
+    {
+      "id": "col-silhouettes",
+      "links": [
+        {
+          "id": "fl-all",
+          "href": "/shop",
+          "label": "All Collection",
+          "visible": true
+        },
+        {
+          "id": "fl-anarkali",
+          "href": "/shop?category=Anarkali",
+          "label": "Anarkali",
+          "visible": true
+        },
+        {
+          "id": "fl-3piece",
+          "href": "/shop?category=Kurta Set",
+          "label": "Kurta Set",
+          "visible": true
+        },
+        {
+          "id": "fl-coord",
+          "href": "/shop?category=Co-ord Sets",
+          "label": "Co-ord Sets",
+          "visible": true
+        },
+        {
+          "id": "fl-chikankari",
+          "href": "/shop?category=Chikankari Suit",
+          "label": "Chikankari Suit",
+          "visible": true
+        }
+      ],
+      "title": "THE SILHOUETTES",
+      "visible": true
+    },
+    {
+      "id": "col-house",
+      "links": [
+        {
+          "id": "fl-about",
+          "href": "/about",
+          "label": "About Atelier",
+          "visible": true
+        },
+        {
+          "id": "fl-contact",
+          "href": "/contact",
+          "label": "Contact Atelier",
+          "visible": true
+        },
+        {
+          "id": "fl-story",
+          "href": "/#brand-story",
+          "label": "Brand Philosophy",
+          "visible": true
+        },
+        {
+          "id": "fl-curated",
+          "href": "/#curated",
+          "label": "Curated Signatures",
+          "visible": true
+        },
+        {
+          "id": "fl-ig",
+          "href": "https://instagram.com/aabhaclothing",
+          "label": "Instagram Lookbook",
+          "visible": true,
+          "openInNewTab": true
+        }
+      ],
+      "title": "THE HOUSE",
+      "visible": true
+    },
+    {
+      "id": "col-care",
+      "links": [
+        {
+          "id": "fl-track",
+          "href": "/my-orders",
+          "label": "Track Orders & GST Bills",
+          "visible": true
+        },
+        {
+          "id": "fl-whatsapp",
+          "href": "whatsapp",
+          "label": "WhatsApp Concierge",
+          "visible": true
+        },
+        {
+          "id": "fl-email",
+          "href": "email",
+          "label": "care@aabhaclothing.com",
+          "visible": true
+        },
+        {
+          "id": "fl-shipping",
+          "href": "/policy?topic=shipping",
+          "label": "Shipping Policy",
+          "visible": true
+        },
+        {
+          "id": "fl-returns",
+          "href": "/policy?topic=returns",
+          "label": "14-Day Exchanges & Returns",
+          "visible": true
+        },
+        {
+          "id": "fl-faq",
+          "href": "/policy?topic=faq",
+          "label": "FAQ",
+          "visible": true
+        },
+        {
+          "id": "fl-privacy",
+          "href": "/policy?topic=privacy",
+          "label": "Privacy Policy",
+          "visible": true
+        },
+        {
+          "id": "fl-terms",
+          "href": "/policy?topic=terms",
+          "label": "Terms & Conditions",
+          "visible": true
+        }
+      ],
+      "title": "CLIENT CARE",
+      "visible": true
+    }
+  ],
+  "footerTagline": "Premium Indian women’s ethnic wear crafted in small handloom batches with modern silhouettes and timeless elegance.",
+  "footerCopyright": "© 2026 AABHA CLOTHING. All rights reserved.",
+  "customPages": [
+    {
+      "id": "page-our-craft",
+      "slug": "our-craft",
+      "title": "The Artisanal Weaves of AABHA",
+      "content": "Each garment at AABHA is conceived as a living homage to indigenous Indian textile art. From hand-spun Chanderi silk to delicate Mulmul cotton, our karigars spend weeks perfecting each silhouette.\n\nWe employ pure French seams, hand-rolled hems, and skin-friendly natural dyes so that every piece feels effortless against your skin from morning celebrations to midnight soirees.",
+      "subtitle": "Preserving handloom craftsmanship across Rajasthan & Bengal",
+      "createdAt": "2026-01-01",
+      "heroImage": "https://res.cloudinary.com/ortlyekv/image/upload/v1796664636/aabha-clothing/brand_story_editorial_1791119191742.jpg",
+      "metaTitle": "Our Craft & Heritage | AABHA CLOTHING",
+      "published": true,
+      "updatedAt": "2026-10-22",
+      "metaDescription": "Discover the artisanal craftsmanship and handloom heritage behind AABHA ethnic wear."
+    },
+    {
+      "id": "page-garment-care",
+      "slug": "garment-care",
+      "title": "Garment Longevity & Mulmul Care Guide",
+      "content": "Natural fibers like Mulmul, Chanderi, and organza are delicate treasures. We recommend gentle hand-washing in cold water with mild organic detergent, or professional dry cleaning for embroidered and zari garments.\n\nAlways air dry in shade to preserve color brilliance, and iron inside out on a low-to-medium silk setting.",
+      "subtitle": "Nurturing your handloom ensembles for years of grace",
+      "createdAt": "2026-01-01",
+      "heroImage": "https://res.cloudinary.com/ortlyekv/image/upload/v1796664634/aabha-clothing/hero_slide_ethnic_1791228741882.jpg",
+      "metaTitle": "Garment Care & Longevity Guide | AABHA CLOTHING",
+      "published": true,
+      "updatedAt": "2026-10-22",
+      "metaDescription": "Best practices for caring for your hand-spun Chanderi, Mulmul, and artisanal ensembles."
+    }
+  ]
+}
